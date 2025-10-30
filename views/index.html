@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Booking System</title>
+
+  <!-- Bootstrap CSS -->
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+    rel="stylesheet">
+
+      <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <style>
+    .card:hover {
+  transform: translateY(-4px);
+  transition: transform 0.2s ease;
+}
+
+    .gallery-img {
+  transition: transform .25s ease, box-shadow .25s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,.06);
+}
+.gallery-img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 24px rgba(0,0,0,.12);
+}
+
+    body {
+      background-color: #f8f9fa;
+    }
+    .hero {
+      background: url('https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+    .hero h1 {
+      font-size: 3rem;
+    }
+    .feature-card { transition: transform .2s ease, box-shadow .2s ease; }
+.feature-card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0,0,0,.08); }
+  
+/* Services / Amenities styling */
+.services-section {
+  background: linear-gradient(to bottom right, #f9f9f9, #f0f4f8);
+}
+.feature-card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar styling */
+.navbar-brand,
+.nav-link {
+  color:#004080 !important;
+  font-weight:600;
+}
+
+.nav-link:hover {
+  color:#007bff !important;
+}
+
+
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light" style="background-color:#e9f4ff;">
+  <div class="container">
+    <a class="navbar-brand" href="/">Hotel Booking</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="/">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="/rooms">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="/booking">Book Now</a></li>
+        <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="text-center">
+      <h1>Welcome to Paradise Hotel</h1>
+      <p>Book your dream stay with us today!</p>
+      <a href="/booking" class="btn btn-primary mt-3">Book Now</a>
+
+    </div>
+  </section>
+
+<!-- About Us -->
+<section class="py-5 services-section">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <h2 class="mb-3">About Paradise Hotel</h2>
+        <p class="lead mb-3">
+          Nestled in the heart of the city, Paradise Hotel blends modern comfort with warm hospitality.
+        </p>
+        <p class="mb-4">
+          Whether you’re here for business or leisure, enjoy spacious rooms, attentive service, and
+          effortless access to shopping, dining, and cultural landmarks.
+        </p>
+        <ul class="list-unstyled">
+          <li>• 24/7 reception & concierge</li>
+          <li>• Complimentary high-speed Wi-Fi</li>
+          <li>• On-site dining & room service</li>
+          <li>• Airport pickup on request</li>
+        </ul>
+        <a href="/rooms" class="btn btn-outline-primary mt-3">Explore Rooms</a>
+      </div>
+      <div class="col-lg-6">
+        <img
+          src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=1200"
+          alt="Lobby"
+          class="img-fluid rounded shadow-sm"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Services / Amenities -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <h2 class="text-center mb-4">Services & Amenities</h2>
+    <p class="text-center text-muted mb-5">Everything you need for a comfortable stay.</p>
+
+    <div class="row g-4">
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card feature-card h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-wifi display-6 mb-3"></i>
+            <h5 class="card-title">Free High-Speed Wi-Fi</h5>
+            <p class="card-text text-muted">Unlimited, secure internet across all rooms and lounges.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card feature-card h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-cup-hot display-6 mb-3"></i>
+            <h5 class="card-title">Complimentary Breakfast</h5>
+            <p class="card-text text-muted">Fresh buffet with hot and continental options daily.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card feature-card h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-car-front display-6 mb-3"></i>
+            <h5 class="card-title">On-Site Parking</h5>
+            <p class="card-text text-muted">Secure parking with 24/7 surveillance and access.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card feature-card h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-building display-6 mb-3"></i>
+            <h5 class="card-title">Conference Rooms</h5>
+            <p class="card-text text-muted">Modern AV-equipped spaces for meetings and events.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card feature-card h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-bus-front display-6 mb-3"></i>
+            <h5 class="card-title">Airport Transfers</h5>
+            <p class="card-text text-muted">Pre-book shuttle service to and from the airport.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card feature-card h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-heart-pulse display-6 mb-3"></i>
+            <h5 class="card-title">24/7 Support</h5>
+            <p class="card-text text-muted">Front desk and concierge available around the clock.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <h2 class="text-center mb-4">Gallery</h2>
+    <p class="text-center text-muted mb-5">A glimpse of our rooms and spaces.</p>
+
+    <div class="row g-3">
+      <div class="col-6 col-md-4">
+        <img class="img-fluid rounded gallery-img" loading="lazy"
+             src="https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=1200"
+             alt="Hotel lobby" />
+      </div>
+      <div class="col-6 col-md-4">
+        <img class="img-fluid rounded gallery-img" loading="lazy"
+             src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1200"
+             alt="Deluxe bedroom" />
+      </div>
+      <div class="col-6 col-md-4">
+        <img class="img-fluid rounded gallery-img" loading="lazy"
+             src="https://images.pexels.com/photos/262048/pexels-photo-262048.jpeg?auto=compress&cs=tinysrgb&w=1200"
+             alt="Suite interior" />
+      </div>
+      <div class="col-6 col-md-4">
+        <img class="img-fluid rounded gallery-img" loading="lazy"
+             src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=1200"
+             alt="Dining area" />
+      </div>
+      <div class="col-6 col-md-4">
+        <img class="img-fluid rounded gallery-img" loading="lazy"
+             src="https://images.pexels.com/photos/70441/pexels-photo-70441.jpeg?auto=compress&cs=tinysrgb&w=1200"
+             alt="Poolside" />
+      </div>
+      <div class="col-6 col-md-4">
+        <img class="img-fluid rounded gallery-img" loading="lazy"
+             src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=1200"
+             alt="Reception desk" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Location / Map -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Find Us</h2>
+    <p class="text-center text-muted mb-5">
+      Located in the heart of Birmingham — steps away from shopping, dining, and entertainment.
+    </p>
+
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <h5>Paradise Hotel Birmingham</h5>
+        <p>
+          📍 123 Broad Street, Birmingham City Centre, B1 2HQ, United Kingdom<br>
+          📞 +44 121 555 6789<br>
+          ✉️ info@paradisehotel.co.uk
+        </p>
+        <p>
+          Our hotel offers easy access to the Bullring, New Street Station, and the city’s major landmarks. 
+          On-site parking and airport transfers are available for all guests.
+        </p>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="ratio ratio-16x9 shadow rounded">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.639301795033!2d-1.9015709231668154!3d52.48624347204827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4870bc8adcae6c3f%3A0x2587fcae4cf249be!2sBirmingham%20City%20Centre%2C%20Birmingham%2C%20UK!5e0!3m2!1sen!2suk!4v1730333333333!5m2!1sen!2suk" 
+            width="600" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials / Reviews -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <h2 class="text-center mb-4">What Our Guests Say</h2>
+    <p class="text-center text-muted mb-5">Real experiences from our valued visitors.</p>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body text-center">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle mb-3" width="80" height="80" alt="guest">
+            <p class="fst-italic">"A wonderful stay! The staff were friendly, the breakfast was delicious, and the rooms were spotless."</p>
+            <h6 class="mt-3 mb-0">— Sarah L.</h6>
+            <small class="text-muted">London, UK</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body text-center">
+            <img src="https://randomuser.me/api/portraits/men/35.jpg" class="rounded-circle mb-3" width="80" height="80" alt="guest">
+            <p class="fst-italic">"Perfect location near the city centre. Loved the modern decor and comfortable beds."</p>
+            <h6 class="mt-3 mb-0">— James R.</h6>
+            <small class="text-muted">Manchester, UK</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body text-center">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" class="rounded-circle mb-3" width="80" height="80" alt="guest">
+            <p class="fst-italic">"Five stars! Excellent service, great amenities, and a beautiful view from our suite."</p>
+            <h6 class="mt-3 mb-0">— Priya K.</h6>
+            <small class="text-muted">Birmingham, UK</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
