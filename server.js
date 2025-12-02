@@ -7,7 +7,7 @@ require("dotenv").config(); // ✅ loads .env file variables
 
 const app = express();
 
-PORT=4000
+const PORT = process.env.PORT || 4000;
 
 
 
@@ -373,7 +373,6 @@ app.use((err, req, res, next) => {
 
 
 
-const PORT = process.env.PORT || 3000; // ✅ use Render’s port when deployed
 
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);

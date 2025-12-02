@@ -20,14 +20,21 @@
   transition: transform 0.2s ease;
 }
 
-    .gallery-img {
-  transition: transform .25s ease, box-shadow .25s ease;
-  box-shadow: 0 2px 10px rgba(0,0,0,.06);
-}
-.gallery-img:hover {
-  transform: scale(1.02);
-  box-shadow: 0 10px 24px rgba(0,0,0,.12);
-}
+    
+  .gallery-img{
+    width:100%;
+    height:220px;           /* consistent thumb height */
+    object-fit:cover;       /* crop nicely without distortion */
+    border-radius:.5rem;
+    transition: transform .25s ease, box-shadow .25s ease;
+    box-shadow: 0 2px 10px rgba(0,0,0,.06);
+  }
+  .gallery-img:hover{
+    transform: scale(1.02);
+    box-shadow: 0 10px 24px rgba(0,0,0,.12);
+  }
+
+
 
     body {
       background-color: #f8f9fa;
@@ -82,7 +89,7 @@
   <!-- Navbar -->
 <nav class="navbar navbar-expand-lg navbar-light" style="background-color:#e9f4ff;">
   <div class="container">
-    <a class="navbar-brand" href="/">Hotel Booking</a>
+    <a class="navbar-brand" href="/">Paradise Hotel</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -219,36 +226,48 @@
     <p class="text-center text-muted mb-5">A glimpse of our rooms and spaces.</p>
 
     <div class="row g-3">
-      <div class="col-6 col-md-4">
+      <div class="col-6 col-md-4 col-lg-3">
         <img class="img-fluid rounded gallery-img" loading="lazy"
              src="https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=1200"
              alt="Hotel lobby" />
       </div>
-      <div class="col-6 col-md-4">
+      <div class="col-6 col-md-4 col-lg-3">
         <img class="img-fluid rounded gallery-img" loading="lazy"
              src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1200"
              alt="Deluxe bedroom" />
       </div>
-      <div class="col-6 col-md-4">
+      <div class="col-6 col-md-4 col-lg-3">
         <img class="img-fluid rounded gallery-img" loading="lazy"
              src="https://images.pexels.com/photos/262048/pexels-photo-262048.jpeg?auto=compress&cs=tinysrgb&w=1200"
              alt="Suite interior" />
       </div>
-      <div class="col-6 col-md-4">
+      <div class="col-6 col-md-4 col-lg-3">
         <img class="img-fluid rounded gallery-img" loading="lazy"
              src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=1200"
              alt="Dining area" />
       </div>
-      <div class="col-6 col-md-4">
+      <div class="col-6 col-md-4 col-lg-3">
         <img class="img-fluid rounded gallery-img" loading="lazy"
              src="https://images.pexels.com/photos/70441/pexels-photo-70441.jpeg?auto=compress&cs=tinysrgb&w=1200"
              alt="Poolside" />
       </div>
-      <div class="col-6 col-md-4">
+      <div class="col-6 col-md-4 col-lg-3">
         <img class="img-fluid rounded gallery-img" loading="lazy"
              src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=1200"
              alt="Reception desk" />
       </div>
+      <div class="col-6 col-md-4 col-lg-3">
+  <img class="img-fluid gallery-img" loading="lazy"
+       src="https://images.pexels.com/photos/260931/pexels-photo-260931.jpeg?auto=compress&cs=tinysrgb&w=1200"
+       alt="Hotel restaurant" />
+</div>
+
+<div class="col-6 col-md-4 col-lg-3">
+  <img class="img-fluid gallery-img" loading="lazy"
+       src="https://images.unsplash.com/photo-1496412705862-e0088f16f791?q=80&w=1200&auto=format&fit=crop"
+       alt="Evening exterior of hotel" />
+</div>
+
     </div>
   </div>
 </section>
